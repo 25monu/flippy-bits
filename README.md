@@ -12,4 +12,6 @@ It begins with 0, and each stage appends the complement of the whole string so f
 0110100110010110
 …
 
-<img width="959" height="183" alt="image" src="https://github.com/user-attachments/assets/4128b59f-795c-46ab-84f5-d4985f76dc48" />
+<img width="959" height="183" alt="image" src="https://github.com/user-attachments/assets/7ce1f2e8-4582-4eff-9426-8c254b8d1891" />
+
+
